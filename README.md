@@ -9,8 +9,6 @@ ufw allow 443/tcp
 ufw allow 443/udp
 ufw allow 80/tcp
 ufw allow 80/udp
-ufw allow 443/tcp
-ufw allow 443/udp
 ufw allow 2033/tcp
 ufw allow 2033/udp
 ufw allow 2052/tcp

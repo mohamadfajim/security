@@ -19,6 +19,8 @@ ufw allow 2082/tcp
 ufw allow 2082/udp
 ufw allow 8880/tcp
 ufw allow 8880/udp
+ufw allow 1234/tcp
+ufw allow 1234/udp
 
 ````
 
